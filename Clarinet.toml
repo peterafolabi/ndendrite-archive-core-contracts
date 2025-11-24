@@ -1,0 +1,23 @@
+[project]
+name = "ndendrite-archive-core-contracts"
+authors = []
+description = ""
+telemetry = true
+requirements = []
+cache_dir = "/home/runner/workspace/ndendrite-archive-core-contracts/./.requirements"
+boot_contracts = ["pox", "costs-v2", "bns"]
+[contracts.ndendrite-archive-core-contracts]
+path = "contracts/ndendrite-archive-core-contracts.clar"
+
+[repl]
+costs_version = 2
+parser_version = 2
+
+[repl.analysis]
+passes = ["check_checker"]
+
+[repl.analysis.check_checker]
+strict = false
+trusted_sender = false
+trusted_caller = false
+callee_filter = false
